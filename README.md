@@ -16,7 +16,7 @@ Se faltar dado sobre imóvel, tomador do TAC, inquérito, ACP, defesa prévia ou
 
 ## Instalação no Cowork
 
-No Claude Desktop, abra a área de plugins do Cowork, escolha adicionar um marketplace e informe `https://github.com/sbroggioadv/ambiental-judicial-os-marketplace`. Instale **ambiental-judicial-os**, abra uma conversa e execute `/ambiental-judicial-install` para configurar; use `/ambiental-judicial-master` para conduzir o caso.
+No Claude Desktop, abra a área de plugins do Cowork, escolha adicionar um marketplace e informe `https://github.com/Ia-Combativa-Market-Place/ambiental-judicial-os-marketplace`. Instale **ambiental-judicial-os**, abra uma conversa e execute `/ambiental-judicial-install` para configurar; use `/ambiental-judicial-master` para conduzir o caso.
 
 ## Escopo e limites
 
